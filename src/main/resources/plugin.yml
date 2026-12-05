@@ -1,0 +1,24 @@
+name: BMSEnchantCheck
+version: 1.0.0
+main: bms.enchantcheck.BMSEnchantCheck
+api-version: '26.2'
+depend:
+- AdvancedEnchantments
+- LivingNPC
+commands:
+  engui:
+    aliases:
+    - enchantgui
+    description: Check an item for compatible custom enchantments
+  bmsenchantnpc:
+    description: Internal console-only NPC entry
+  bmsenchantaudit:
+    description: Check enchantment inspector integration
+    permission: bmsenchants.admin
+permissions:
+  bmsenchants.gui:
+    description: Open the enchantment checker remotely
+    default: false
+  bmsenchants.admin:
+    description: Audit the enchantment checker
+    default: op

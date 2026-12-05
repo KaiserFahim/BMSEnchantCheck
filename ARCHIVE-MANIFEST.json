@@ -1,0 +1,34 @@
+{
+  "name": "BMSEnchantCheck",
+  "repo": "BMSEnchantCheck",
+  "version": "1.0.0",
+  "live": false,
+  "artifact": "artifacts/BMSEnchantCheck-1.0.0.jar",
+  "sha256": "278024311249ee7670249b2e9d10ee2262a0829a9a78a95e6873d629f8f55ea6",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/enchantcheck/BMSEnchantCheck",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_checker_20261126\\BMSEnchantCheck.java",
+      "sha256": "0b014a09c9d734417649d34aee48b0edb757572e6fdfdebfaf318b60aabb5a49",
+      "alternatives": []
+    },
+    {
+      "class": "bms/enchantcheck/CheckRules",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\checker\\CheckRules.java",
+      "sha256": "5aa2fec0788eb09367481c7b0775364207e57676e98e8b69feff56938489a0a0",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_equipment_20261126\\CheckRules.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_checker_20261126\\CheckRules.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\advanced_enchant_preview_20261126\\CheckRules.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\advanced_enchant_preview_20261126\\before\\plugins\\BMSEnchantCheck-1.0.0.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_checker_20261126\\after\\plugins\\BMSEnchantCheck-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}
